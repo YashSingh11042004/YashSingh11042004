@@ -1,35 +1,31 @@
-### Yash Singh
+<div align="center">
+  <img src="assets/header.svg" alt="Yash Singh, AI Engineer" width="100%"/>
+</div>
 
-AI Engineer in Gandhinagar, India. I build LLM applications that are meant to run in production: retrieval with citations, agents with approval gates, and document pipelines that return structured, validated output.
+<br/>
 
-Currently focused on agentic systems, RAG, and intelligent document processing on AWS Bedrock and the Claude API. 10+ hackathons.
+I build LLM applications meant to run in production: retrieval that cites its sources, agents that ask before they act, and document pipelines that return structured, validated output. Currently focused on agentic systems, RAG and intelligent document processing with Claude and AWS Bedrock.
 
-#### Selected work
+<br/>
 
-**[agentic-ai-automation-platform](https://github.com/YashSingh11042004/agentic-ai-automation-platform)**
-Claude agent runtime with tool calling, per-tool human approval, bounded execution and a live step-by-step log. FastAPI, with Go and Rust sidecars.
+<img src="assets/sec-work.svg" alt="Selected work" width="100%"/>
 
-**[enterprise-rag-platform](https://github.com/YashSingh11042004/enterprise-rag-platform)**
-PDF ingestion, vector search with reranking, and answers that cite their source pages. FastAPI, ChromaDB, Go gateway, Rust BM25 engine.
+<table>
+<tr><td><a href="https://github.com/YashSingh11042004/agentic-ai-automation-platform"><img src="assets/card-0.svg" width="410" alt="agentic-ai-automation-platform"/></a></td><td><a href="https://github.com/YashSingh11042004/enterprise-rag-platform"><img src="assets/card-1.svg" width="410" alt="enterprise-rag-platform"/></a></td></tr>
+<tr><td><a href="https://github.com/YashSingh11042004/enterprise-document-intelligence"><img src="assets/card-2.svg" width="410" alt="enterprise-document-intelligence"/></a></td><td><a href="https://github.com/YashSingh11042004/ApplyPilot"><img src="assets/card-3.svg" width="410" alt="ApplyPilot"/></a></td></tr>
+<tr><td><a href="https://github.com/YashSingh11042004/interviewos-120"><img src="assets/card-4.svg" width="410" alt="interviewos-120"/></a></td><td><a href="https://github.com/YashSingh11042004?tab=repositories"><img src="assets/card-5.svg" width="410" alt="More on GitHub"/></a></td></tr>
+</table>
 
-**[enterprise-document-intelligence](https://github.com/YashSingh11042004/enterprise-document-intelligence)**
-Structured extraction from PDFs through Claude, AWS Bedrock, or a fully offline rule-based mode.
+<img src="assets/sec-stack.svg" alt="Stack" width="100%"/>
 
-**[ApplyPilot](https://github.com/YashSingh11042004/ApplyPilot)**
-Job-application assistant with a FastAPI backend, React dashboard and Chrome extension. The user always reviews and submits.
+<img src="assets/stack.svg" alt="Python, TypeScript, Go, Rust, FastAPI, Next.js, React, Claude API, AWS Bedrock, ChromaDB, Docker" width="100%"/>
 
-**[interviewos-120](https://github.com/YashSingh11042004/interviewos-120)**
-Adaptive 120-day interview-prep system with a DSA bank, simulator and job tracker. Next.js and FastAPI.
+<img src="assets/sec-contact.svg" alt="Contact" width="100%"/>
 
-#### Stack
+<p>
+  <a href="https://www.linkedin.com/in/yash-singh-852474255"><img src="assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/yashsingh11042004/"><img src="assets/btn-leetcode.svg" alt="LeetCode"/></a>
+  <a href="https://github.com/YashSingh11042004?tab=repositories"><img src="assets/btn-github.svg" alt="All repositories"/></a>
+</p>
 
-Python, TypeScript, Go, Rust, SQL  
-FastAPI, Next.js, React  
-Claude API, AWS Bedrock, ChromaDB, sentence-transformers  
-Docker, GitHub Actions, pytest
-
-#### Contact
-
-[LinkedIn](https://www.linkedin.com/in/yash-singh-852474255) · [LeetCode](https://leetcode.com/u/yashsingh11042004/)
-
-Open to AI / GenAI engineering roles.
+<img src="assets/status.svg" alt="Open to AI / GenAI engineering roles" width="100%"/>

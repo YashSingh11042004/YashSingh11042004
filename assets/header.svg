@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Yash Singh, AI Engineer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="n" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+<clipPath id="r"><rect width="1000" height="240" rx="18"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="1000" height="240" fill="#0b0f17"/>
+<circle r="150" fill="#7c3aed" opacity=".38" filter="url(#b)"><animate attributeName="cx" values="820;900;760;820" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="40;110;30;40" dur="11s" repeatCount="indefinite"/></circle>
+<circle r="130" fill="#0ea5e9" opacity=".30" filter="url(#b)"><animate attributeName="cx" values="640;720;600;640" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="210;150;230;210" dur="9s" repeatCount="indefinite"/></circle>
+<rect width="1000" height="240" fill="url(#p)"/>
+<g><animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="1s" fill="freeze"/>
+<text x="58" y="104" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5" fill="url(#n)">Yash Singh</text>
+<text x="60" y="140" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="19" fill="#8b949e">AI Engineer  ·  Gandhinagar, India</text></g>
+<clipPath id="c0"><rect x="60" y="156" height="32" width="0"><animate attributeName="width" values="0;0;528.0;528.0;0;0" keyTimes="0.0000;0.0000;0.0950;0.2150;0.2375;1.0000" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<text x="60" y="178" font-family="'SF Mono',ui-monospace,Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#7dd3fc" textLength="528.0" lengthAdjust="spacing" clip-path="url(#c0)">Building production-grade agentic AI systems</text>
+<rect y="158" width="2" height="26" fill="#22d3ee"><animate attributeName="x" values="60;60;588.0;588.0;60;60" keyTimes="0.0000;0.0000;0.0950;0.2150;0.2375;1.0000" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<clipPath id="c1"><rect x="60" y="156" height="32" width="0"><animate attributeName="width" values="0;0;372.0;372.0;0;0" keyTimes="0.0000;0.2500;0.3450;0.4650;0.4875;1.0000" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<text x="60" y="178" font-family="'SF Mono',ui-monospace,Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#7dd3fc" textLength="372.0" lengthAdjust="spacing" clip-path="url(#c1)">RAG with citations, not guesses</text>
+<rect y="158" width="2" height="26" fill="#22d3ee"><animate attributeName="x" values="60;60;432.0;432.0;60;60" keyTimes="0.0000;0.2500;0.3450;0.4650;0.4875;1.0000" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<clipPath id="c2"><rect x="60" y="156" height="32" width="0"><animate attributeName="width" values="0;0;540.0;540.0;0;0" keyTimes="0.0000;0.5000;0.5950;0.7150;0.7375;1.0000" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<text x="60" y="178" font-family="'SF Mono',ui-monospace,Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#7dd3fc" textLength="540.0" lengthAdjust="spacing" clip-path="url(#c2)">Document intelligence on AWS Bedrock + Claude</text>
+<rect y="158" width="2" height="26" fill="#22d3ee"><animate attributeName="x" values="60;60;600.0;600.0;60;60" keyTimes="0.0000;0.5000;0.5950;0.7150;0.7375;1.0000" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<clipPath id="c3"><rect x="60" y="156" height="32" width="0"><animate attributeName="width" values="0;0;456.0;456.0;0;0" keyTimes="0.0000;0.7500;0.8450;0.9650;0.9875;1.0000" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<text x="60" y="178" font-family="'SF Mono',ui-monospace,Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#7dd3fc" textLength="456.0" lengthAdjust="spacing" clip-path="url(#c3)">10+ hackathons. Shipping, not demoing.</text>
+<rect y="158" width="2" height="26" fill="#22d3ee"><animate attributeName="x" values="60;60;516.0;516.0;60;60" keyTimes="0.0000;0.7500;0.8450;0.9650;0.9875;1.0000" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+
+</g>
+<rect x=".5" y=".5" width="999" height="239" rx="17.5" fill="none" stroke="#263041"/>
+</svg>
