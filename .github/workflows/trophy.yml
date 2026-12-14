@@ -20,7 +20,7 @@ jobs:
         with:
           username: YashSingh11042004
           token: ${{ secrets.GITHUB_TOKEN }}
-          output_path: trophy.svg
+          output_path: ./trophy.svg
           theme: onedark
 
       - name: Commit if changed
