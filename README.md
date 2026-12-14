@@ -14,7 +14,7 @@ I build LLM applications meant to run in production: retrieval that cites its so
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YashSingh11042004&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub trophies"/>
+  <img src="trophy.svg" alt="GitHub trophies"/>
 </p>
 
 <br/>
