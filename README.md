@@ -17,6 +17,13 @@ I build LLM applications meant to run in production: retrieval that cites its so
   <img src="trophy.svg" alt="GitHub trophies"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg"/>
+    <img src="dist/github-contribution-grid-snake.svg" alt="Contribution graph" width="100%"/>
+  </picture>
+</p>
+
 <br/>
 
 <img src="assets/sec-work.svg" alt="Selected work" width="100%"/>
