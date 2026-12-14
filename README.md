@@ -6,16 +6,9 @@
 
 I build LLM applications meant to run in production: retrieval that cites its sources, agents that ask before they act, and document pipelines that return structured, validated output. Currently focused on agentic systems, RAG and intelligent document processing with Claude and AWS Bedrock.
 
+**Focus:** AI Engineering · Generative AI · RAG Systems · Agentic AI · AI Automation · Backend Engineering
+
 <br/>
-
-<p align="center">
-  <img src="assets/card-focus.svg" width="410" alt="Engineering Focus"/>
-  <img src="assets/card-stack.svg" width="410" alt="Technology Stack"/>
-</p>
-
-<p align="center">
-  <img src="trophy.svg" alt="GitHub trophies"/>
-</p>
 
 <p align="center">
   <picture>
