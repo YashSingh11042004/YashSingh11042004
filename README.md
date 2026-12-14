@@ -9,8 +9,8 @@ I build LLM applications meant to run in production: retrieval that cites its so
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YashSingh11042004&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashSingh11042004&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages"/>
+  <img src="dist/stats.svg" width="440" alt="GitHub stats"/>
+  <img src="dist/languages.svg" width="440" alt="Top languages"/>
 </p>
 
 <p align="center">
