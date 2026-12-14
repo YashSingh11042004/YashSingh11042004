@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="215" viewBox="0 0 440 215" role="img" aria-label="GitHub stats">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d1117"/>
+<stop offset="1" stop-color="#161b22"/>
+</linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="439" height="214" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<text x="24" y="36" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">GitHub Stats</text>
+<rect x="24" y="46" width="40" height="3" rx="1.5" fill="#58a6ff"/>
+<text x="24" y="80" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Contributions (last year)</text>
+<text x="24" y="98" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#58a6ff">76</text>
+<text x="24" y="114" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Commits</text>
+<text x="24" y="132" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#3fb950">42</text>
+<text x="24" y="148" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Pull requests</text>
+<text x="24" y="166" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#d2a8ff">20</text>
+<text x="24" y="182" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Issues</text>
+<text x="24" y="200" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0883e">0</text>
+<text x="232" y="80" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Reviews</text>
+<text x="232" y="98" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ff7b72">0</text>
+<text x="232" y="114" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Public repos</text>
+<text x="232" y="132" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#79c0ff">6</text>
+<text x="232" y="148" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Total stars</text>
+<text x="232" y="166" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e3b341">0</text>
+<text x="232" y="182" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Followers</text>
+<text x="232" y="200" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#56d364">8</text>
+</svg>
