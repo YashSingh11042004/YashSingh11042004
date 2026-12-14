@@ -8,6 +8,17 @@ I build LLM applications meant to run in production: retrieval that cites its so
 
 <br/>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YashSingh11042004&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashSingh11042004&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YashSingh11042004&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub trophies"/>
+</p>
+
+<br/>
+
 <img src="assets/sec-work.svg" alt="Selected work" width="100%"/>
 
 <table>
