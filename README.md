@@ -9,8 +9,8 @@ I build LLM applications meant to run in production: retrieval that cites its so
 <br/>
 
 <p align="center">
-  <img src="assets/card-focus.svg" width="440" alt="Engineering Focus"/>
-  <img src="assets/card-stack.svg" width="440" alt="Technology Stack"/>
+  <img src="assets/card-focus.svg" width="410" alt="Engineering Focus"/>
+  <img src="assets/card-stack.svg" width="410" alt="Technology Stack"/>
 </p>
 
 <p align="center">
