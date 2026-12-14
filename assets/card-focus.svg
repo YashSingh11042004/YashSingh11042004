@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="215" viewBox="0 0 440 215" role="img" aria-label="Engineering Focus">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><clipPath id="k"><rect x="1" y="1" width="438" height="213" rx="13"/></clipPath></defs>
+<rect x="1" y="1" width="438" height="213" rx="13" fill="#0f1623" stroke="#263041"/>
+<g clip-path="url(#k)"><rect x="1" y="1" width="4" height="213" fill="url(#g)"/></g>
+<text x="24" y="40" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Engineering Focus</text>
+<rect x="24" y="50" width="36" height="3" rx="1.5" fill="url(#g)"/>
+<circle cx="27.5" cy="87" r="3.5" fill="#22d3ee"/>
+<text x="40" y="92" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">AI Engineering</text>
+<circle cx="27.5" cy="125" r="3.5" fill="#22d3ee"/>
+<text x="40" y="130" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">Generative AI</text>
+<circle cx="27.5" cy="163" r="3.5" fill="#22d3ee"/>
+<text x="40" y="168" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">RAG Systems</text>
+<circle cx="233.5" cy="87" r="3.5" fill="#22d3ee"/>
+<text x="246" y="92" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">Agentic AI</text>
+<circle cx="233.5" cy="125" r="3.5" fill="#22d3ee"/>
+<text x="246" y="130" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">AI Automation</text>
+<circle cx="233.5" cy="163" r="3.5" fill="#22d3ee"/>
+<text x="246" y="168" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#c9d1d9">Backend Engineering</text>
+</svg>
